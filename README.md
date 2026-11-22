@@ -2,8 +2,6 @@
 
 **Darkus Hack** is a tool that i developed as a cheat for **ROB RUN**. It is designed to start the overlay after the game reaches its main menu, then monitor whether the overlay successfully detects in-game player data.
 
-> This README documents the supplied v1 package and its configuration. The archive does not include source code or a detailed list of in-game cheat features, so undocumented functions, hotkeys, and menu options are not claimed here.
-
 ## Package contents
 
 ```text
