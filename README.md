@@ -1,6 +1,6 @@
-# Darkus Hack v1 — ROB RUN
+# Darkus Hack — ROB RUN
 
-**Darkus Hack v1** is a tool that i developed as a cheat for **ROB RUN**. It is designed to start the overlay after the game reaches its main menu, then monitor whether the overlay successfully detects in-game player data.
+**Darkus Hack** is a tool that i developed as a cheat for **ROB RUN**. It is designed to start the overlay after the game reaches its main menu, then monitor whether the overlay successfully detects in-game player data.
 
 > This README documents the supplied v1 package and its configuration. The archive does not include source code or a detailed list of in-game cheat features, so undocumented functions, hotkeys, and menu options are not claimed here.
 
@@ -78,7 +78,7 @@ The supplied archive does not document the overlay's individual cheat options, h
 - **Developer:** Murat Mehmeti
 - **Project ownership:** Created and maintained by Murat Mehmeti
 - **Verification:** The creator confirms that this is their project and that the release has been verified
-- **Release:** Darkus Hack v1
+- **Release:** Darkus Hack
 
 ## Security and fair-play notice
 
