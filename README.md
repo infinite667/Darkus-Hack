@@ -146,5 +146,3 @@ The supplied v3 feature list describes expanded player and world visualization, 
 
 **Maintainer:** Murat Mehmeti  
 **GitHub:** [github.com/infinite667](https://github.com/infinite667)
-
-The supplied v3 feature description is based on Trent's release information. Original authorship, applicable licenses and third-party copyright notices must be respected. Rebranding does not establish ownership of inherited code or assets.
