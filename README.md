@@ -1,136 +1,446 @@
-# Darkus Hack v2
+# Darkus Hack V3
 
-**Kernel-driver-based game utility for Rob Run, featuring an in-game overlay, player and loot visualization, aiming controls, radar, and a roulette statistics dashboard.**
+**Kernel-driver-based game utility for Rob Run, featuring an in-game overlay, advanced player and loot visualization, aiming controls, triggerbot, recoil compensation, radar, and a roulette statistics dashboard.**
 
 **Developer / maintainer:** Murat Mehmeti  
 **GitHub:** [github.com/infinite667](https://github.com/infinite667)  
-**Platform:** Windows  
+**Platform:** Windows (64-bit)  
 **Target game:** Rob Run  
-**Version:** v2
+**Version:** V3  
+**Interface theme:** Dark / Purple
+
+---
 
 ## Overview
 
-Darkus Hack v2 is a Windows application with a startup console and a black-and-purple in-game configuration interface. Its console reports game detection, system checks, payload extraction, and kernel-driver mapping status. The menu groups its controls into nine tabs: **Players, Labels, Loot, Aim, Radar, Colors, Roulette, Recoil, and Settings**.
+Darkus Hack V3 is an updated Windows application featuring a startup console and a black-and-purple in-game configuration interface.
 
-Feature availability and behavior can depend on the game version, Windows configuration, and current application build. The descriptions below reflect the controls present in the application's interface; they are not independent performance guarantees.
+V3 builds upon the feature set available in Darkus Hack V2, incorporating additional options from a newer third-party release while retaining the Darkus visual identity.
+
+The application consists of two primary components:
+
+1. **Startup Console:** Displays initialization progress, system checks, payload extraction, and kernel-driver mapping status.
+2. **In-Game Menu:** Provides access to player visualization, targeting configuration, world-object overlays, radar, appearance customization, and roulette statistics.
+
+### What's New in V3?
+
+Compared with Darkus Hack V2, the V3 interface includes:
+
+- Expanded player ESP configuration and rendering options.
+- Off-screen player indicators.
+- Additional player-list and filtering controls.
+- Improved loot and economy-related visualization.
+- Expanded aim-assist settings.
+- New configurable triggerbot controls.
+- Additional recoil-compensation options.
+- Expanded radar and full-map marker settings.
+- More extensive color customization.
+- Updated menu organization and navigation.
+- Darkus Hack V3 branding and purple-accented console presentation.
+
+**Important:** The descriptions reflect controls identified in the application's embedded interface. Individual functionality, game compatibility, and runtime behavior have not been independently verified.
+
+---
 
 ## Features
 
-### Players — player and vehicle overlays
+### 1. ESP — Player and Vehicle Visualization
 
-Control on-screen player indicators and configure how characters are represented:
+The ESP section provides configurable visual overlays for characters, vehicles, and other supported game entities.
 
-- Enable or disable player ESP, show your own character, and include clan members or police coworkers.
-- Display player **boxes**, **skeletons**, **head markers**, and **chams** (highlighted character silhouettes).
-- Configure **vehicle chams**, vehicle markers, and available vehicle-occupant indicators.
-- Adjust ESP range, skeleton range, and line width.
-- Player role markers use role-dependent colors (civilian, citizen, police, and robber).
+**Player Visualization**
 
-### Labels — player information
+- Enable or disable player ESP.
+- Display player boxes and configurable box styles.
+- Adjust box thickness.
+- Display player skeletons and head markers.
+- Enable character chams and visual highlights.
+- Display health bars where supported.
+- Configure maximum player-rendering distance.
+- Adjust skeleton rendering distance.
+- Customize overlay text scaling.
+- Enable off-screen player indicators.
+- Adjust off-screen indicator range.
+- Display a player-list overlay.
+- Include or exclude supported player categories.
+- Configure party-member filtering.
 
-Choose which details appear next to player indicators:
+**Vehicle Visualization**
 
-- Held weapon, distance, armor status, and crouching status.
-- Health display where supported; the interface notes health is available for the user's own character only.
-- Player names are listed as unavailable for remote players in this build.
-- Displayed distance is measured from the camera position.
+- Enable vehicle ESP.
+- Display supported vehicle markers.
+- Configure vehicle chams.
+- Display vehicle-related information and occupant indicators where available.
 
-### Loot — item and world-object visibility
+Actual information availability depends on the game and application build.
 
-Select which categories of world loot and objects are displayed:
+### 2. Tags — Player Information
 
-- Loose items, loot nodes, containers, doors, dropped loot, and vehicle loot.
-- Filter item visibility by rarity: no rarity, common, uncommon, rare, epic, legendary, and exotic.
-- Rarity filters apply across applicable loot categories.
+The Tags section controls information displayed alongside supported player overlays.
 
-### Aim — targeting configuration
+Available information includes:
 
-Configure the application's aim-assist controls:
+- Equipped or held weapon.
+- Distance from the camera.
+- Armor status.
+- Crouching status.
+- Health information where supported.
+- Player role identification.
+- Supported player labels and status indicators.
 
-- Hold-key activation, field-of-view (FOV) indicator, and visible-target filtering.
-- Closest-target priority, inclusion options for clan members and police coworkers, and exclusion of downed players.
-- Optional target-joint randomization between head, neck, and chest.
-- Adjustable FOV radius, smoothing, and maximum aim range.
+Some information may be unavailable for remote players because of limitations in the data exposed by the game.
 
-### Radar — nearby activity overview
+### 3. Loot — World and Economy Visualization
 
-An overhead, player-centered radar view with configurable range:
+The Loot section provides configuration options for displaying supported items, containers, and world objects.
 
-- Toggle the radar and include supported world markers such as loot, doors, containers, and vehicles.
-- Player markers follow relevant visibility selections on the Players tab.
-- A center arrow represents your position; hollow markers represent downed players.
+**General Loot ESP**
 
-### Colors — visual customization
+- Loose items.
+- Loot nodes.
+- Storage containers.
+- Doors.
+- Dropped loot.
+- Vehicle loot.
+- Supported world objects.
 
-Customize shared overlay-marker, label, and reticle colors. Player role colors remain associated with their roles where applicable.
+**Additional V3 Categories**
 
-### Roulette — statistics and tracking
+- Weed plants and cargo-related objects.
+- Container FULL/EMPTY indicators.
+- Cash pickups.
+- Cash amount labels.
+- Money tables.
+- Dirty and clean cash information where supported.
+- Active grenade indicators.
 
-A separate **Roulette Tracker** with a round display and statistical dashboards:
+**Rarity Filtering**
 
-- Spin history, streak tracking, and number-frequency heatmap.
-- Hit-rate comparison, even-money bets, dozens and columns, and top/bottom number summaries.
-- Overdue-number tracking, transition matrix, and RNG analysis displays.
-- Smart Bet Advisor, bet spread, and profit projection panels.
+Supported rarity categories include:
 
-**Note:** Roulette results are statistical observations, not guarantees of future outcomes. Gambling results remain uncertain; apparent patterns can occur by chance.
+- No rarity.
+- Common.
+- Uncommon.
+- Rare.
+- Epic.
+- Legendary.
+- Exotic.
 
-### Recoil — mouse compensation controls
+Rarity filtering applies to compatible loot categories.
 
-Configure recoil compensation when firing:
+### 4. Combat — Aim Assist, Triggerbot and Recoil
 
-- Enable or disable vertical compensation.
-- Adjust strength, smoothing, and start delay.
-- Choose whether compensation applies during hipfire, aim-down-sights (ADS), or both.
+The Combat tab combines several features that were previously separated into different sections.
 
-### Settings — application options
+#### Aim Assist
 
-- Overlay-related options, including a **Stream Proof** setting intended to exclude the overlay from certain capture methods.
-- Stretched-resolution width and height fields; `0` selects automatic detection.
-- Preset controls where available.
+Available configuration options include:
 
-## Application interface
+- Enable or disable aim assist.
+- Configure activation controls.
+- Select Hold or Toggle activation where available.
+- Adjust aim field of view (FOV).
+- Display an aim FOV indicator.
+- Configure smoothing.
+- Adjust maximum targeting distance.
+- Enable visibility checks.
+- Prioritize closer targets.
+- Configure target-category filters.
+- Exclude downed players.
+- Select supported target joints.
+- Randomize supported target joints.
+- Enable target-lock behavior.
 
-Darkus Hack v2 uses a dark interface with purple accents and two main components:
+#### Triggerbot — New in V3
 
-1. **Startup console:** Displays initialization progress, status messages, and failures.
-2. **In-game menu:** Organizes the available features and configuration controls.
+V3 introduces additional triggerbot controls.
 
-**Reported shortcuts:** `F1` for menu, `Insert` to toggle the menu, and `End` to exit. Actual behavior may vary by build.
+The interface exposes:
 
-## Startup and troubleshooting
+- Triggerbot enable/disable.
+- Configurable activation key.
+- Hold or Toggle activation.
+- Target visibility checks.
+- Head-only target selection.
+- Target-category filtering.
+- First-shot delay.
+- Randomized firing delays.
+- Burst count.
+- Burst delay.
+- Cooldown configuration.
+- Maximum activation range.
 
-Keep the application package and any associated configuration or payload files together. The console may refer to an auxiliary component named `kd2.exe` during its driver-mapping stage.
+These settings are exposed in the interface; their effectiveness and implementation have not been verified through gameplay testing.
 
-### `kd2.exe` startup issue — reported workaround
+#### Recoil Compensation
 
-A previously observed error was:
+V3 retains recoil-related controls, including:
+
+- Enable or disable recoil compensation.
+- Adjust compensation strength.
+- Configure smoothing.
+- Set start delay.
+- Configure hipfire behavior.
+- Configure aim-down-sights (ADS) behavior.
+- Select activation keys and Hold/Toggle behavior where supported.
+
+### 5. Radar — Player and World Overview
+
+The radar system provides a configurable overhead view of supported nearby activity.
+
+Available controls include:
+
+- Enable or disable radar.
+- Adjust radar range.
+- Configure radar size.
+- Adjust radar opacity.
+- Enable radar rotation.
+- Display supported player markers.
+- Display downed-player indicators.
+- Display supported loot markers.
+- Configure additional world-marker categories.
+- Enable full-map player markers where supported.
+
+Marker visibility is affected by the relevant ESP configuration and available game data.
+
+### 6. Colors — Interface and Overlay Customization
+
+The Colors tab provides customization options for supported visual elements.
+
+Available categories include:
+
+- Player role colors.
+- ESP box colors.
+- Character highlighting colors.
+- Chams colors.
+- Label and text colors.
+- Status-indicator colors.
+- Loot and rarity colors.
+- Economy-related overlay colors.
+- Additional supported marker colors.
+
+V3 exposes more color-related controls than V2.
+
+The application's default appearance uses a dark background with purple accents.
+
+### 7. Roulette — Statistics and Tracking
+
+Darkus Hack V3 retains the roulette statistics interface.
+
+Supported panels and controls include:
+
+- Current round display.
+- Spin history.
+- Streak tracking.
+- Number-frequency heatmap.
+- Hit-rate comparison.
+- Even-money bet statistics.
+- Dozens and columns analysis.
+- Top and bottom number summaries.
+- Overdue-number tracking.
+- Number transition matrix.
+- RNG analysis.
+- Smart Bet Advisor.
+- Bet spread.
+- Profit projection.
+- Streak continuation analysis.
+
+**Important:** Roulette statistics describe historical observations and mathematical patterns. They cannot guarantee future outcomes or reliably predict independent random results.
+
+---
+
+## Application Interface
+
+Darkus Hack V3 uses a black-and-purple interface designed to provide a consistent experience between the startup console and the in-game menu.
+
+### Startup Console
+
+The console presents:
+
+- Darkus Hack V3 branding.
+- Developer information.
+- GitHub reference.
+- System initialization messages.
+- System-check results.
+- Payload extraction status.
+- Kernel-driver mapping status.
+- Initialization errors and diagnostics.
+
+The console uses purple accents for branding, white text for general information, and status-dependent colors for diagnostic messages.
+
+### In-Game Menu
+
+The menu contains seven primary tabs:
+
+| Tab | Description |
+|---|---|
+| ESP | Player and vehicle visualization |
+| Tags | Player information and labels |
+| Loot | Items, world objects, and economy visualization |
+| Combat | Aim assist, triggerbot, and recoil configuration |
+| Radar | Player and world radar settings |
+| Colors | Overlay and visual customization |
+| Roulette | Statistics, tracking, and analytical dashboards |
+
+The menu uses a vertical navigation structure with grouped configuration controls.
+
+**Controls and shortcuts:** Menu activation, closing, and other keyboard shortcuts depend on the particular executable build. Refer to the running application's supported controls.
+
+---
+
+## V2 vs. V3 Comparison
+
+| Feature | V2 | V3 |
+|---|---|---|
+| Player ESP | Yes | Expanded |
+| Vehicle ESP | Yes | Yes |
+| Player skeletons and chams | Yes | Yes |
+| Configurable player boxes | Basic | Expanded |
+| Health-bar options | Limited | Expanded |
+| Off-screen indicators | No separate controls | Yes |
+| Player-list overlay | No | Yes |
+| Party-member filtering | Limited | Expanded |
+| Loot ESP | Yes | Expanded |
+| Economy-specific ESP | No separate section | Yes |
+| Aim assist | Yes | Expanded |
+| Target lock | No separate control | Yes |
+| Triggerbot | No menu controls | Yes |
+| Recoil compensation | Yes | Expanded |
+| Radar | Basic | Expanded |
+| Full-map player markers | No separate control | Yes |
+| Color customization | Basic | Expanded |
+| Roulette dashboard | Yes | Retained |
+| Menu tabs | 9 | 7 |
+| Darkus branding | Yes | Updated for V3 |
+
+These differences describe the settings exposed by the two versions, not independently validated runtime capabilities.
+
+---
+
+## Startup and Troubleshooting
+
+The application includes a startup process that may involve:
+
+1. Initial system checks.
+2. Application payload extraction.
+3. Kernel-driver mapping.
+4. Game-related initialization.
+5. In-game interface initialization.
+
+If an initialization stage fails, the console may display an error explaining which operation was unsuccessful.
+
+### Kernel Driver Mapping Error
+
+One observed failure is:
 
 ```text
-[ERROR] Driver mapping failed.
+ERROR Driver mapping failed.
+
 kd2.exe returned a non-zero exit code.
+Files are present but the mapper could not load the driver.
 ```
 
-The following sequence was **reported by a user as a successful workaround** for that specific issue; it has not been independently verified as a general fix:
+This indicates that the driver-mapping process did not complete successfully.
 
-1. Open **Rob Run** and close the game after reaching its main menu.
-2. If Darkus Hack has been launched previously, locate the generated `payloads` folder and check whether `kd2.exe` is present.
-3. The reported sequence involved starting that `kd2.exe` component before launching Darkus Hack again.
-4. Reopen Darkus Hack and check whether startup proceeds normally.
+Potential causes include:
 
-**Security warning:** `kd2.exe` is a kernel-driver mapping component. Do not execute an unverified binary or override antivirus, driver-signature enforcement, Memory Integrity, or anti-cheat protections to make it run. The workaround is included for documentation, not as a safety or compatibility guarantee.
+- Driver compatibility issues.
+- Windows security restrictions.
+- Driver initialization errors.
+- Conflicting kernel components.
+- Application or operating-system incompatibility.
 
-If the error persists, inspect the console output and Windows Code Integrity events to understand whether a driver was rejected.
+**Security notice:** The application contains functionality associated with kernel-level driver mapping. Such components can affect operating-system stability and security.
 
-## Compatibility and safety
+Do not disable Windows security protections, driver-signature enforcement, antivirus protection, or anti-cheat safeguards to force the application to start.
 
-- Designed for Windows; compatibility across Windows versions and game updates is not guaranteed.
-- Kernel-level components can affect system integrity and stability. Verify binaries and use only software you trust.
-- The game may prohibit third-party cheats or overlays; use can result in penalties or account restrictions.
-- This is **not an official Rob Run product**.
-- Branding does not establish ownership of third-party source code; original authorship and applicable licenses remain relevant.
+For investigation, review the console output and relevant Windows event logs, including Code Integrity events.
 
-## Developer
+---
 
-**Murat Mehmeti**  
+## Compatibility
+
+**Operating System:** Windows 64-bit  
+**Target Application:** Rob Run  
+**Interface:** Embedded HTML/CSS/JavaScript  
+**Kernel Component:** Driver-mapping functionality
+
+Compatibility may depend on:
+
+- Windows version and build.
+- Windows security configuration.
+- Game version.
+- Application build.
+- Driver compatibility.
+
+Successful initialization and full functionality are not guaranteed across all systems.
+
+---
+
+## Security and Disclaimer
+
+Darkus Hack V3 is an independent, unofficial application and is not affiliated with the developers or publishers of Rob Run.
+
+Please consider the following:
+
+- Kernel-level components can affect operating-system stability and security.
+- Third-party executable files should be independently verified before execution.
+- Modified binaries may trigger endpoint-security detections.
+- Online games may prohibit cheats and unauthorized overlays.
+- Use may result in account restrictions or other enforcement actions.
+- Interface settings do not guarantee that corresponding backend functionality works.
+- Branding changes do not establish ownership of third-party code or remove original authorship or license obligations.
+
+### Third-Party Components
+
+Darkus Hack V3 incorporates modifications to a newer third-party executable.
+
+The Darkus branding, presentation, and maintenance information identify this customized release. Underlying components may originate from other developers and remain subject to their applicable licensing and attribution requirements.
+
+---
+
+## Version History
+
+### V3
+
+- Updated application branding.
+- Black-and-purple interface refinements.
+- Updated console presentation.
+- Expanded player ESP controls.
+- Additional player indicators and filters.
+- Expanded loot and economy visualization.
+- Additional aim-assist settings.
+- Triggerbot configuration.
+- Expanded recoil controls.
+- Improved radar configuration.
+- Additional color customization.
+- Consolidated seven-tab navigation.
+- Retained roulette statistics interface.
+
+### V2
+
+- Black-and-purple branded interface.
+- Player and vehicle ESP.
+- Player labels.
+- Loot visualization.
+- Aim-assist controls.
+- Radar.
+- Recoil configuration.
+- Roulette statistics.
+- Nine-tab configuration menu.
+
+---
+
+## Developer / Maintainer
+
+**Murat Mehmeti**
+
 GitHub: [github.com/infinite667](https://github.com/infinite667)
+
+**Project:** Darkus Hack V3  
+**Platform:** Windows  
+**Target game:** Rob Run
+
+---
+
+**Darkus Hack V3 — Interface customization, expanded configuration, and updated feature integration.**
