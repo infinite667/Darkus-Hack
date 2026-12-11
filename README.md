@@ -1,11 +1,42 @@
 # Darkus Hack v3 | ROB RUN
 
+<div align="center">
+
+![Language: Documentation](https://img.shields.io/badge/Language-Documentation-6B7280?style=flat-square) ![Target: Windows](https://img.shields.io/badge/Target-Windows-0078D6?style=flat-square) ![Project: Game Modification](https://img.shields.io/badge/Project-Game%20Modification-5B6CFF?style=flat-square)
+
+*A Windows game-modification project for ROB RUN with interface, overlay, and radar features.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Features](#features)
+  - [Core architecture and identity-related controls](#core-architecture-and-identity-related-controls)
+  - [Aim](#aim)
+  - [TriggerBot](#triggerbot)
+  - [Recoil](#recoil)
+  - [Visibility system](#visibility-system)
+  - [Player ESP and Chams](#player-esp-and-chams)
+  - [Misc — player status and management](#misc-player-status-and-management)
+  - [Radar](#radar)
+  - [Loot and economy ESP](#loot-and-economy-esp)
+  - [Colors and display](#colors-and-display)
+  - [Roulette tracker](#roulette-tracker)
+  - [Interface and configuration](#interface-and-configuration)
+- [Application interface](#application-interface)
+- [Version 3 overview](#version-3-overview)
+- [Compatibility and security](#compatibility-and-security)
+- [Credits and attribution](#credits-and-attribution)
+- [Maintainer](#maintainer)
+
+---
+
 > A Windows game-modification project for ROB RUN with interface, overlay, and radar features.
 
-![Version](https://img.shields.io/badge/version-v3-8b5cf6)
-![Platform](https://img.shields.io/badge/platform-Windows-18181b)
-![Game](https://img.shields.io/badge/game-ROB%20RUN-18181b)
-![Theme](https://img.shields.io/badge/theme-Dark%20Purple-8b5cf6)
 
 **Darkus Hack v3** is a Windows-based third-party game utility for ROB RUN, featuring a redesigned black-and-purple interface, player and world overlays, targeting controls, radar, and a roulette statistics dashboard.
 
@@ -148,3 +179,7 @@ The supplied v3 feature list describes expanded player and world visualization, 
 
 **Maintainer:** Murat Mehmeti  
 **GitHub:** [github.com/infinite667](https://github.com/infinite667)
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
