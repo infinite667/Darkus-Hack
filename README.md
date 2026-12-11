@@ -15,28 +15,17 @@
 ## Table of Contents
 
 - [Features](#features)
-  - [Core architecture and identity-related controls](#core-architecture-and-identity-related-controls)
-  - [Aim](#aim)
-  - [TriggerBot](#triggerbot)
-  - [Recoil](#recoil)
-  - [Visibility system](#visibility-system)
-  - [Player ESP and Chams](#player-esp-and-chams)
-  - [Misc — player status and management](#misc-player-status-and-management)
-  - [Radar](#radar)
-  - [Loot and economy ESP](#loot-and-economy-esp)
-  - [Colors and display](#colors-and-display)
-  - [Roulette tracker](#roulette-tracker)
-  - [Interface and configuration](#interface-and-configuration)
 - [Application interface](#application-interface)
 - [Version 3 overview](#version-3-overview)
 - [Compatibility and security](#compatibility-and-security)
 - [Credits and attribution](#credits-and-attribution)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > A Windows game-modification project for ROB RUN with interface, overlay, and radar features.
-
 
 **Darkus Hack v3** is a Windows-based third-party game utility for ROB RUN, featuring a redesigned black-and-purple interface, player and world overlays, targeting controls, radar, and a roulette statistics dashboard.
 
@@ -180,6 +169,8 @@ The supplied v3 feature list describes expanded player and world visualization, 
 **Maintainer:** Murat Mehmeti  
 **GitHub:** [github.com/infinite667](https://github.com/infinite667)
 
-## Maintainer
+## Researcher
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+**Murat Mehmeti** — [infinite667](https://github.com/infinite667)
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
