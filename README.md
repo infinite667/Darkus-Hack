@@ -1,5 +1,7 @@
 # Darkus Hack v3 | ROB RUN
 
+> A Windows game-modification project for ROB RUN with interface, overlay, and radar features.
+
 ![Version](https://img.shields.io/badge/version-v3-8b5cf6)
 ![Platform](https://img.shields.io/badge/platform-Windows-18181b)
 ![Game](https://img.shields.io/badge/game-ROB%20RUN-18181b)
